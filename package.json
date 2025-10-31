@@ -1,0 +1,13 @@
+{
+  "name": "twitch-duel-bot",
+  "version": "1.0.0",
+  "description": "Twitch Duel Bot with rating, streaks and record system",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
